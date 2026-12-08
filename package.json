@@ -23,7 +23,7 @@
     "unocss": "^66.13.0"
   },
   "devDependencies": {
-    "@iconify-json/material-icon-theme": "^1.2.77",
+    "@iconify-json/material-icon-theme": "^1.2.78",
     "@iconify-json/ph": "^1.2.2",
     "@unocss/astro": "^66.12.0"
   }
