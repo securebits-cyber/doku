@@ -11,16 +11,16 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.2",
-    "astro": "^7.4.14",
-    "astro-mermaid": "^2.2.0",
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.5.1",
+    "astro-mermaid": "^2.2.2",
     "mermaid": "^12.4.1",
     "satteri": "^0.11.7",
     "sharp": "^0.35.3",
     "starlight-plugin-icons": "^1.1.6",
     "starlight-scroll-to-top": "^2.0.0",
     "starlight-videos": "^0.5.0",
-    "unocss": "^66.13.0"
+    "unocss": "^66.14.0"
   },
   "devDependencies": {
     "@iconify-json/material-icon-theme": "^1.2.78",
